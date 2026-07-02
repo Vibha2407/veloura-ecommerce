@@ -1,0 +1,9 @@
+@import "tailwindcss";
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Manrope",sans-serif;
+     background: #FFFDFD;
+  color: #222222;
+}
